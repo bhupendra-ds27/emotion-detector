@@ -3,7 +3,7 @@
 > A Machine Learning web app that detects **emotions from text** using Natural Language Processing.  
 > Built with Python, Scikit-learn, and Streamlit.
 
-🔴 **Live Demo:** [Click here to try it](https://your-app-name.streamlit.app) ← *deploy karne ke baad apna link yahan daalo*
+🔴 **Live Demo:** [Click here to try it](https://your-app-name.streamlit.app) 
 
 ---
 
